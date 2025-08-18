@@ -98,6 +98,12 @@ audio, sample_rate = diffwave_predict(spectrogram, model_dir, fast_sampling=True
 python -m diffwave.inference --fast /path/to/model /path/to/spectrogram -o output.wav
 ```
 
+### Batch inference
+```
+pip install .
+python -m diffwave.batch_inference
+```
+
 ### Pretrained checkpoint
 Download pretrained DiffWave checkpoint [here](https://huggingface.co/Yihan2023/WildSpoof_TTS_Track/blob/main/DiffWave.pt)
 
