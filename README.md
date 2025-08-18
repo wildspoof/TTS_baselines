@@ -48,9 +48,10 @@ Put necessary Grad-TTS and HiFi-GAN checkpoints into `checkpts` folder in root G
     ```
 4. Check out folder called `out` for generated audios.
 
+### Pretrained checkpoint
+Download pretrained GradTTS checkpoint [here](https://huggingface.co/Yihan2023/WildSpoof_TTS_Track/blob/main/GradTTS.pt)
 
-
-# Vocoder -- DiffWav
+# Vocoder -- DiffWave
 ## Install
 
 Install using pip:
@@ -98,7 +99,7 @@ python -m diffwave.inference --fast /path/to/model /path/to/spectrogram -o outpu
 ```
 
 ### Pretrained checkpoint
-[]()
+Download pretrained DiffWave checkpoint [here](https://huggingface.co/Yihan2023/WildSpoof_TTS_Track/blob/main/DiffWave.pt)
 
 ## References
 - Monotonic Alignment Search algorithm is used for unsupervised duration modelling, official github repository: [link](https://github.com/jaywalnut310/glow-tts).
